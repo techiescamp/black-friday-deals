@@ -10,7 +10,7 @@ web hosting and creator tools, checked and updated through Cyber Monday.</p>
 
 <!-- STATS:START -->
 
-[![deals live](https://img.shields.io/badge/deals_live-35_of_41-22c55e?style=for-the-badge)](#categories) ![black friday](https://img.shields.io/badge/black_friday-Nov_27%2C_2026-111827?style=for-the-badge) ![cyber monday](https://img.shields.io/badge/cyber_monday-Nov_30%2C_2026-6366f1?style=for-the-badge) ![last checked](https://img.shields.io/badge/last_checked-Nov_18%2C_2026-0ea5e9?style=for-the-badge)
+[![deals live](https://img.shields.io/badge/deals_live-36_of_42-22c55e?style=for-the-badge)](#categories) ![black friday](https://img.shields.io/badge/black_friday-Nov_27%2C_2026-111827?style=for-the-badge) ![cyber monday](https://img.shields.io/badge/cyber_monday-Nov_30%2C_2026-6366f1?style=for-the-badge) ![last checked](https://img.shields.io/badge/last_checked-Nov_18%2C_2026-0ea5e9?style=for-the-badge)
 <!-- STATS:END -->
 
 </div>
@@ -164,7 +164,7 @@ Our favourite deals this year for everyone working in **DevOps, Cloud, Kubernete
     </td>
     <td align="center" width="20%">
       <a href="#creator-tools">🎬<br><b>Creator Tools</b></a><br>
-      <sub>6 deals</sub>
+      <sub>7 deals</sub>
     </td>
   </tr>
 </table>
@@ -532,6 +532,13 @@ Writing and teaching what you know is one of the best ways to grow as an enginee
     <td align="center">🟢&nbsp;Live</td>
   </tr>
   <tr>
+    <td align="center"><img src="https://www.google.com/s2/favicons?domain=taskade.com&sz=128" width="32" height="32" alt="Taskade logo"><br><a href="https://www.taskade.com/pricing"><ins><b>Taskade</b></ins></a></td>
+    <td>Turn one prompt into a hosted app for courses, client portals, and demos</td>
+    <td align="center"><b>30% off first year on yearly plans</b><br><sub>⌛ Ends Dec 31, 2026</sub></td>
+    <td align="center" nowrap><a href="https://www.taskade.com/pricing"><img src="https://img.shields.io/badge/Code-CYBER-f97316?style=for-the-badge&labelColor=111827" alt="CYBER" height="26"></a></td>
+    <td align="center">🟢&nbsp;Live</td>
+  </tr>
+  <tr>
     <td align="center"><img src="https://www.google.com/s2/favicons?domain=kit.com&sz=128" width="32" height="32" alt="Kit (formerly ConvertKit) logo"><br><a href="https://devopscube.com/recommends/kit"><ins><b>Kit (formerly ConvertKit)</b></ins></a></td>
     <td>Email newsletters and automations for creators</td>
     <td align="center"><b>Up to 25% off annual Pro plan</b></td>
@@ -613,8 +620,9 @@ Black Friday 2026 is on **Nov 27, 2026** and Cyber Monday 2026 is on **Nov 30, 2
 - **Beehiiv**: Up to 20% off with code `DCUBE20OFF`
 - **Ghost**: Up to 20% off annual plans
 - **Teachable**: Up to 30% off
+- **Taskade**: 30% off first year on yearly plans with code `CYBER`
 - **Kit (formerly ConvertKit)**: Up to 25% off annual Pro plan
-- **ElevenLabs**: Up to 55% off
+- …and 1 more in [Creator Tools](#creator-tools).
 
 </details>
 
@@ -627,13 +635,14 @@ Black Friday 2026 is on **Nov 27, 2026** and Cyber Monday 2026 is on **Nov 30, 2
 - `BFCM802`: Cloudways
 - `BFCM55`: Squarespace
 - `DCUBE20OFF`: Beehiiv
+- `CYBER`: Taskade
 
 </details>
 
 <details>
 <summary><b>How often is this Black Friday tracker updated?</b></summary>
 
-We check every deal during the sale and mark it 🟢 Live, ⏳ Soon or ⛔ Expired. Last checked: **Nov 18, 2026**. 35 of 41 deals are live.
+We check every deal during the sale and mark it 🟢 Live, ⏳ Soon or ⛔ Expired. Last checked: **Nov 18, 2026**. 36 of 42 deals are live.
 
 </details>
 <!-- FAQ:END -->

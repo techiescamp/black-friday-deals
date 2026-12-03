@@ -322,6 +322,14 @@ categories:
         description: Create and sell online courses
         offer: Up to 30% off
         status: live
+      - name: Taskade
+        domain: taskade.com
+        url: https://www.taskade.com/pricing
+        description: Turn one prompt into a hosted app for courses, client portals, and demos
+        offer: 30% off first year on yearly plans
+        code: CYBER
+        valid: Ends Dec 31, 2026
+        status: live
       - name: Kit (formerly ConvertKit)
         domain: kit.com
         url: https://devopscube.com/recommends/kit
